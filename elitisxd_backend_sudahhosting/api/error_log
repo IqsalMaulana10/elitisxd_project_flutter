@@ -1,0 +1,228 @@
+[13-Jul-2026 16:31:53 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 16:32:05 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 16:32:43 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 16:33:02 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 16:35:35 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 16:46:33 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 16:47:44 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 17:05:58 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 17:07:09 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 17:09:09 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 17:09:47 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 17:10:46 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 22:59:13 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 22:59:28 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 23:00:10 Asia/Jakarta] PHP Warning:  Undefined array key "comment" in /home/salticob/public_html/api/controllers/ReviewController.php on line 40
+[13-Jul-2026 23:38:57 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 23:39:24 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[13-Jul-2026 23:40:15 Asia/Jakarta] PHP Warning:  Undefined array key "comment" in /home/salticob/public_html/api/controllers/ReviewController.php on line 40
+[14-Jul-2026 00:15:08 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 00:22:30 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 00:38:04 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 01:44:03 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 01:51:03 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:03 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:03 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 01:51:07 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:07 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:07 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 01:51:18 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:18 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:18 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 01:51:23 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:23 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:23 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 01:51:33 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:33 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:33 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 01:51:39 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:39 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:39 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 01:51:47 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:47 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 01:51:47 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:00:05 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:05 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:05 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:00:11 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:11 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:11 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:00:39 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:39 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:39 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:00:42 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:42 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:42 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:00:47 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:47 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:00:47 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:01:15 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 02:01:15 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:01:15 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:01:15 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:01:20 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:01:20 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:01:20 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:01:24 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:01:24 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:01:24 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:01:41 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:01:41 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:01:41 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:03:42 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 02:03:42 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:03:42 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:03:42 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:03:52 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:03:52 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:03:52 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:03:57 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:03:57 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:03:57 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 02:04:06 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:04:06 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 02:04:06 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 03:33:56 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 03:33:56 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 03:33:56 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 03:33:56 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 03:34:06 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 03:34:06 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 03:34:06 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 10:47:25 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 10:47:25 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:47:25 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:47:25 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 10:47:33 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:47:33 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:47:33 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 10:47:41 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 10:47:41 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:47:41 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:47:41 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 10:47:57 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:47:57 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:47:57 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 10:48:13 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:48:13 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:48:13 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 10:52:58 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:52:58 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:52:58 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 10:57:28 Asia/Jakarta] PHP Warning:  Undefined array key "movie_id" in /home/salticob/public_html/api/controllers/ReviewController.php on line 58
+[14-Jul-2026 10:57:28 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:57:28 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:57:28 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 10:57:51 Asia/Jakarta] PHP Warning:  Undefined variable $body in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:57:51 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 62
+[14-Jul-2026 10:57:51 Asia/Jakarta] PHP Warning:  Undefined variable $userId in /home/salticob/public_html/api/controllers/ReviewController.php on line 63
+[14-Jul-2026 11:13:07 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:07 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:07 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:10 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:10 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:59 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:59 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:59 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:13:59 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Warning:  Undefined variable $router in /home/salticob/public_html/api/api/index.php on line 110
+[14-Jul-2026 11:19:27 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Call to a member function put() on null in /home/salticob/public_html/api/api/index.php:110
+Stack trace:
+#0 /home/salticob/public_html/api/core/Router.php(147): {closure}()
+#1 /home/salticob/public_html/api/api/index.php(127): Router->group()
+#2 {main}
+  thrown in /home/salticob/public_html/api/api/index.php on line 110
+[20-Jul-2026 00:46:10 Asia/Jakarta] PHP Warning:  Trying to access array offset on value of type null in /home/salticob/public_html/api/controllers/ReviewController.php on line 119
+[23-Jul-2026 00:16:07 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: Router::get(): Argument #2 ($handler) must be of type array, Closure given, called in /home/salticob/public_html/api/api/index.php on line 231 and defined in /home/salticob/public_html/api/core/Router.php:86
+Stack trace:
+#0 /home/salticob/public_html/api/api/index.php(231): Router->get()
+#1 {main}
+  thrown in /home/salticob/public_html/api/core/Router.php on line 86
+[23-Jul-2026 00:17:28 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: Router::get(): Argument #2 ($handler) must be of type array, Closure given, called in /home/salticob/public_html/api/api/index.php on line 231 and defined in /home/salticob/public_html/api/core/Router.php:86
+Stack trace:
+#0 /home/salticob/public_html/api/api/index.php(231): Router->get()
+#1 {main}
+  thrown in /home/salticob/public_html/api/core/Router.php on line 86
+[23-Jul-2026 00:17:28 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: Router::get(): Argument #2 ($handler) must be of type array, Closure given, called in /home/salticob/public_html/api/api/index.php on line 231 and defined in /home/salticob/public_html/api/core/Router.php:86
+Stack trace:
+#0 /home/salticob/public_html/api/api/index.php(231): Router->get()
+#1 {main}
+  thrown in /home/salticob/public_html/api/core/Router.php on line 86
+[23-Jul-2026 00:17:28 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: Router::get(): Argument #2 ($handler) must be of type array, Closure given, called in /home/salticob/public_html/api/api/index.php on line 231 and defined in /home/salticob/public_html/api/core/Router.php:86
+Stack trace:
+#0 /home/salticob/public_html/api/api/index.php(231): Router->get()
+#1 {main}
+  thrown in /home/salticob/public_html/api/core/Router.php on line 86
+[23-Jul-2026 00:18:30 Asia/Jakarta] PHP Fatal error:  Uncaught TypeError: Router::get(): Argument #2 ($handler) must be of type array, Closure given, called in /home/salticob/public_html/api/api/index.php on line 231 and defined in /home/salticob/public_html/api/core/Router.php:86
+Stack trace:
+#0 /home/salticob/public_html/api/api/index.php(231): Router->get()
+#1 {main}
+  thrown in /home/salticob/public_html/api/core/Router.php on line 86

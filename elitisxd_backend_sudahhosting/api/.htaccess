@@ -1,0 +1,17 @@
+# ==========================================================
+# ELITISXD BACKEND
+# ----------------------------------------------------------
+# Apache Rewrite Rules (api/.htaccess)
+# ==========================================================
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Prevent directory listing
+    Options -Indexes
+
+    # Redirect all requests to index.php if not an actual file or directory
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
